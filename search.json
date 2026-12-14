@@ -1,0 +1,555 @@
+[
+  {
+    "objectID": "submit.html",
+    "href": "submit.html",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "",
+    "text": "Each team publishes one page about its final project on this site: a 600–800 word blog post that explains the project to a general audience. You add the page with a pull request. The teaching staff review it and merge it, and the site updates a few minutes after the merge."
+  },
+  {
+    "objectID": "submit.html#what-you-need",
+    "href": "submit.html#what-you-need",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "What you need",
+    "text": "What you need\n\nA GitHub account. One teammate opens the pull request.\nA cover image: a JPG, 1200 × 675 pixels, under 1 MB.\nPublic links to your GitHub repository and demo video.\nOptional: Quarto, to preview the page on your computer."
+  },
+  {
+    "objectID": "submit.html#steps",
+    "href": "submit.html#steps",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "Steps",
+    "text": "Steps\n\nFork the course repository, Harvard-IACS/AC215-Projects, on GitHub.\nClone your fork and create a branch:\ngit clone https://github.com/YOUR-USERNAME/AC215-Projects.git\ncd AC215-Projects\ngit checkout -b add-my-project\nCopy the template into the folder for your term, for example projects/ac215-fall-2026/. Name your folder after your project, using lowercase letters, numbers and hyphens:\ncp -r _template projects/ac215-fall-2026/my-project\nFill in the front matter, the block between the --- lines at the top of index.qmd. The table below explains each field. Replace every placeholder: the sample title and names, and every word that starts with YOUR-.\nWrite the page. Replace the text under each heading. The headings are a suggested outline: rename, add or remove sections as you need. Write 600–800 words that cover the problem, your solution, the technical approach and the impact, with diagrams or screenshots where they help. Put your images in your project folder, and replace the template’s cover.jpg with your own, keeping the name. A diagram is optional; the template shows how to add one. The example page shows a finished page.\nPreview the page (optional). Run quarto preview in the repository folder. The site opens in your browser and reloads when you save a file.\nCommit, push and open a pull request:\ngit add projects/ac215-fall-2026/my-project\ngit commit -m \"Add My Project (AC215 Fall 2026)\"\ngit push -u origin add-my-project\nOn GitHub, open a pull request from your fork into the main branch of Harvard-IACS/AC215-Projects. Put an x in every box of its checklist, so that [ ] becomes [x].\nWait for the automatic check. The Check pull request workflow checks your folder and builds the whole site. If it fails, select Details, read the error, fix it and push again. The pull request updates by itself.\nRespond to staff feedback. A passing check does not publish your page. The teaching staff review the pull request and may ask for changes. Your page goes live a few minutes after they merge it.\n\nTo change your page after it is published, see One team, one pull request."
+  },
+  {
+    "objectID": "submit.html#one-team-one-pull-request",
+    "href": "submit.html#one-team-one-pull-request",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "One team, one pull request",
+    "text": "One team, one pull request\n\nOne teammate forks the repository and opens the pull request.\nTo change your page while the pull request is open, push more commits to the same branch. The pull request and its check update by themselves. Do not open a second pull request: the check fails on a newer pull request that changes the same project folder as an open one.\nA pull request may change only files in one project folder.\nTo change your page after it is published, first update your fork: on your fork’s GitHub page, select Sync fork. Then start a new branch from main and open a new pull request:\ngit checkout main\ngit pull\ngit checkout -b update-my-project"
+  },
+  {
+    "objectID": "submit.html#course-credit-and-links",
+    "href": "submit.html#course-credit-and-links",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "Course credit and links",
+    "text": "Course credit and links\nThe site adds this line under the cover image of every project page, with a link to the course website. You do not type it. The course and term come from your term folder.\n\nThis article was produced as part of the final project for Harvard’s AC215 Fall 2026 course.\n\nPut the links to your project’s GitHub repository and to your video in other-links. Both are required. They appear in the Project links box beside your page, and at the end of the page on phones. Before you submit, open every link in a private browser window: a private repository, or a video shared only inside Harvard, shows readers an error."
+  },
+  {
+    "objectID": "submit.html#front-matter-fields",
+    "href": "submit.html#front-matter-fields",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "Front matter fields",
+    "text": "Front matter fields\n\n\n\n\n\n\n\n\nField\nRequired\nWhat to write\n\n\n\n\ntitle\nyes\nThe project name.\n\n\nsubtitle\nyes\nOne line that says what the project does.\n\n\ndescription\nyes\nTwo or three sentences for the project card.\n\n\nauthor\nyes\nOne entry per teammate, with name. Optional: github (your username) and linkedin (the part of your profile address after linkedin.com/in/).\n\n\ncategories\nyes\n3 to 5 tags. Reuse tags that other projects already use.\n\n\nimage\nyes\nLeave it as cover.jpg, the name of your cover image.\n\n\nimage-alt\nyes\nOne sentence that describes the cover image for people who cannot see it.\n\n\nother-links\nyes\nLinks to your GitHub repository and your video. Both are required. Change only the href lines.\n\n\ndate\nno\nLeave it out. Your page shows your term’s showcase date."
+  },
+  {
+    "objectID": "submit.html#rules",
+    "href": "submit.html#rules",
+    "title": "AC215 Student Projects - How to submit your blog",
+    "section": "Rules",
+    "text": "Rules\n\nChange only files inside your project folder.\nKeep every image under 1 MB.\nGive every image alt text: image-alt for the cover and fig-alt for images in the page.\nDo not include secrets, API keys, passwords, or private or personal data in the text, the code or the images."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/tastebridge/index.html",
+    "href": "projects/ac215-fall-2026/tastebridge/index.html",
+    "title": "TasteBridge",
+    "section": "",
+    "text": "You love Agatha Christie’s mysteries. Your friend prefers Tolkien’s fantasy novels. You swap recommendations, but each list still reflects just one person’s taste.\nIn TasteBridge, you each pick five favorites. The app suggests five books based on both lists, and you vote together.\nTwo book club members can draw up a shortlist for the whole group. A long-distance couple can share a screen on a call, choose a book and read at their own pace."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/tastebridge/index.html#choose",
+    "href": "projects/ac215-fall-2026/tastebridge/index.html#choose",
+    "title": "TasteBridge",
+    "section": "How two friends choose a book",
+    "text": "How two friends choose a book\nShare one screen in the public app. Take turns adding favorites, then select Find our shared reads. You can vote yes, pass or leave a book undecided. Undo reverses the last vote and keeps the other reader’s answer.\nIn the 1:34 walkthrough, five Christie mysteries and five Tolkien books lead to Umberto Eco’s The Name of the Rose. The book card shows three tags it shares with Christie’s The Mysterious Affair at Styles (mystery, crime and classics) and one with Tolkien’s The Silmarillion (classics).\nYour friend votes yes on The Name of the Rose. How would you vote?\n\nInterestedPassNot sure\n\n\nBoth friends tap Interested, then select Choose this book together. Their choice survives a refresh.\n\n\nIt takes two yes votes to make a match. Keep looking or use Undo to change your vote.\n\n\nYour friend has voted yes. You leave the book undecided.\n\n\n\nTry both readers’ turns in one tab.\nTesting invitations on separate screens. In the six-minute demo, we used two browsers on one computer. One reader copied an invitation link, saved five favorites and closed the tab. The other opened the link later and added five more. Only Tigana got two yes votes. Both votes were still there after a refresh."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/tastebridge/index.html#rank",
+    "href": "projects/ac215-fall-2026/tastebridge/index.html#rank",
+    "title": "TasteBridge",
+    "section": "How TasteBridge ranks books",
+    "text": "How TasteBridge ranks books\nWe grouped editions of the same book in the fantasy and mystery collections of the Goodreads Book Graph. Our data covered 5,000 books and 499,915 interactions from 9,896 readers.\nThe walkthrough shows our earlier model, alternating least squares (ALS). It learned book profiles from ratings. We averaged the profiles of your five favorites to represent your taste.\nThe public app now uses a two-tower model. One tower builds book profiles from descriptions, genres and past readers’ choices. The other picks out different interests in your five favorites. Each book gets a score for each reader, with closer matches carrying more weight.\nWhich book ranks higher for our Christie and Tolkien readers?\n\nBalancedAverage\n\n\nThe Name of the Rose ranks ahead of Death on the Nile. By default, Balance both readers ranks each book by the lower of its two scores.\n\n\nHighest average match lets a strong match for one reader offset a weaker one for the other. In our ALS example, switching to the average moves Death on the Nile ahead of The Name of the Rose.\n\n\n\nWith the same ten favorites, the new model ranked Harry Potter and the Sorcerer’s Stone first under both rules."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/tastebridge/index.html#galaxy",
+    "href": "projects/ac215-fall-2026/tastebridge/index.html#galaxy",
+    "title": "TasteBridge",
+    "section": "How to read the Taste Galaxy map",
+    "text": "How to read the Taste Galaxy map\nSelect Explore the Galaxy map from the shortlist. Blue dots mark your favorites, coral dots mark your friend’s, and numbers 1 through 5 show the recommendations in order. Tap a number to see the closest match on each shelf.\nThe 1:34 walkthrough switches to two fantasy readers for the map. Their first suggestion, The Dragonbone Chair, connects to The Tombs of Atuan and Ship of Magic. Mapping book profiles in two dimensions makes distances between dots approximate.\n\n\n\nThe gold 1 marks the first suggestion for two fantasy readers."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/tastebridge/index.html#results",
+    "href": "projects/ac215-fall-2026/tastebridge/index.html#results",
+    "title": "TasteBridge",
+    "section": "What share of hidden favorites did each method find?",
+    "text": "What share of hidden favorites did each method find?\nWe formed 300 simulated pairs from readers we left out of training. We showed each method five favorites per reader and hid the rest. Each method suggested ten books per pair. We measured the share of each reader’s hidden favorites it found.\nIf a method found 30% of one reader’s hidden favorites and 10% of the other’s, the pair scored 10%. We averaged that lower percentage across all 300 pairs.\nIn November, we retrained ALS for this test using the earlier app’s settings. The default balanced ranking recovered 2.4% of hidden favorites, below the 3.8% for simply picking popular books. Ranking by average match raised the ALS result to 4.3%.\nThe two-tower model recovered 4.7% with balanced ranking and 6.2% with average ranking.\nUnder average ranking, recommending books that people liked together scored 7.1%. Combining that method with ALS scored 7.4%, an inconclusive difference.\n\n\n\nAverage share of hidden favorites recovered for the reader with the lower score in each pair."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/tastebridge/index.html#deployment",
+    "href": "projects/ac215-fall-2026/tastebridge/index.html#deployment",
+    "title": "TasteBridge",
+    "section": "How we run TasteBridge on Google Cloud",
+    "text": "How we run TasteBridge on Google Cloud\nGitHub Actions tests the app and deploys it to Kubernetes on Google Cloud. On December 6, we scaled the recommendation service from one copy to three, then set the target back to one. At both sizes, the service reported the same ALS model and 5,000 books.\nOur training pipeline saved the two-tower model to cloud storage after it cleared the 4.2% threshold for balanced ranking. On December 13, we switched the public app to that model."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html",
+    "href": "projects/ac215-fall-2026/rumi/index.html",
+    "title": "Rumi",
+    "section": "",
+    "text": "In 2026, researchers face a new challenge: filtering the noise. In five arXiv categories related to machine learning, about 500 new papers appear every day; on December 9th there were 557. Literature reviews and exploratory reading are drowning in them, and related work gets harder to find. Our time and energy doesn’t scale like the number of publications, which creates a paradox: the more there is to read, the less we read and learn. So we cope in other ways: a few accounts we follow on X, Slack channels where people relay interesting papers, or informal discussions. This is far from ideal, and it favors the papers with the loudest titles rather than those of the highest quality or relevance.\nBased on the famous quote credited to the Persian poet Rumi, “The art of knowing is knowing what to ignore,” we built a tool that knows you, knows all of the latest research publications as well as what has been said about them, so that it can do the ignoring for you."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html#a-researcher-centered-platform",
+    "href": "projects/ac215-fall-2026/rumi/index.html#a-researcher-centered-platform",
+    "title": "Rumi",
+    "section": "A researcher-centered platform",
+    "text": "A researcher-centered platform\nRumi is built around quality and ease of use. You sign in with Google or GitHub in two clicks. Setting up your profile then takes about a minute: if you like, connect your GitHub repositories, Notion workspace, Obsidian folder, Slack channels or Semantic Scholar profile. You can also upload any file and describe your research and interests in a few sentences.\n\n\n\nSetting up your profile: documents, accounts and a few sentences"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html#the-daily-feed",
+    "href": "projects/ac215-fall-2026/rumi/index.html#the-daily-feed",
+    "title": "Rumi",
+    "section": "The daily feed",
+    "text": "The daily feed\nEvery morning, Rumi shows you a front page:\n\nThe papers that fit your work, each with a one-line headline, a short summary, and the reason it is there.\nWhat people are saying, when a paper is being discussed on Hacker News.\nA chat on every paper, to ask what it means for your own research.\n\nA thumbs up or down on any paper changes what Rumi picks for you from the next morning on. Twice a week, on Mondays and Fridays, Rumi also emails you the best of what arrived since the last email, so you stay on top of new research even in a busy week.\n\n\n\nA front page on getrumi.me\n\n\n\n\n\nAsking a paper’s chat how it relates to your own research"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html#how-it-works",
+    "href": "projects/ac215-fall-2026/rumi/index.html#how-it-works",
+    "title": "Rumi",
+    "section": "How it works",
+    "text": "How it works\n\n\n\narXiv, the map of the day’s research, and one front page per researcher\n\n\nRumi creates a map of the latest research. Every morning, Rumi downloads the day’s new papers from arXiv, cuts each one into chunks, and places every chunk on a similarity-based map. Rumi then places researchers on that map, given their personal context. In the end, a user’s front page displays the papers closest to their work. Every vote moves their location on the map towards the papers they like.\n\n\n\nThe morning run\n\n\nThe map is rebuilt every morning. At 8:03, Cloud Scheduler starts a chain of jobs on Google Cloud: download, convert, embed, store. Converting PDFs is the first step, so we parallelize it across four machines.\n\n\n\nRumi on Google Cloud\n\n\nApp walkthrough. The website and its API run on a Kubernetes cluster, which adds copies of the API, up to six, when the load grows. The API reads the map from Postgres, places new profiles with the same GPU model, and asks Gemini for headlines, summaries and chat answers. GitHub Actions tests every change and deploys it once merged, and a retrained model replaces the current one only if it does better on researchers it never saw. A dashboard and eleven alerts tell us when something breaks."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html#results",
+    "href": "projects/ac215-fall-2026/rumi/index.html#results",
+    "title": "Rumi",
+    "section": "Results",
+    "text": "Results\nWe report statistics on our platform’s speed and cost.\n\n\n\n\n\n\n\nWhat we measured\nResult\n\n\n\n\nRanking score on held-out researchers\n0.857 NDCG@5 (random: 0.684)\n\n\nSemantic search across 800 papers\n0.17 s and $0.00004 per request\n\n\nGemini reading all 800 abstracts\n35 s and $0.35 per request\n\n\nLoad test, 20 users at once\nfront page median latency 0.10 s; 0 failures in 1,311 requests\n\n\nMorning cloud run\n≈ 60 minutes"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html#what-we-learned",
+    "href": "projects/ac215-fall-2026/rumi/index.html#what-we-learned",
+    "title": "Rumi",
+    "section": "What we learned",
+    "text": "What we learned\n\nIn-context search is as good as RAG, but more expensive. Gemini reading every abstract ranked no better than one vector search, at about 9,000 times the cost.\nMonitoring is crucial. Production errors are frequent: arXiv rate limits, a 1,099-paper day timing out, cancelled database queries, and no GPU for retraining. Each one emails us an alert, which helps us find the root cause and fix it durably.\nBuild a platform that scales. Kubernetes runs 2 to 6 copies of our API as load changes; 30,000 test requests scaled it to 6 in 52 seconds. The morning run splits its slowest step over four machines."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/rumi/index.html#the-impact",
+    "href": "projects/ac215-fall-2026/rumi/index.html#the-impact",
+    "title": "Rumi",
+    "section": "The impact",
+    "text": "The impact\nRumi turns an hour of scrolling into a few minutes of reading. A PhD student gets the three papers that touch their thesis this week. A busy researcher walks into a meeting able to say, “Have you seen this? It looks like it applies to what we are doing.”\nTry it at https://getrumi.me: sign in, take a minute to connect your work, and read tomorrow’s research without the fear of missing out."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html",
+    "href": "projects/ac215-fall-2026/mirror/index.html",
+    "title": "Mirror",
+    "section": "",
+    "text": "If you see a therapist, you probably get about one hour a week with them. The other 167 hours are where life happens, and your therapist sees almost none of it. By the next session, a hard Wednesday night has become a vague memory.\nMirror is our attempt to help with those hours in between. It is not a therapist, and it does not diagnose anything. It is a place to check in, feel listened to, and leave a short note that your therapist can use."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#the-problem",
+    "href": "projects/ac215-fall-2026/mirror/index.html#the-problem",
+    "title": "Mirror",
+    "section": "",
+    "text": "If you see a therapist, you probably get about one hour a week with them. The other 167 hours are where life happens, and your therapist sees almost none of it. By the next session, a hard Wednesday night has become a vague memory.\nMirror is our attempt to help with those hours in between. It is not a therapist, and it does not diagnose anything. It is a place to check in, feel listened to, and leave a short note that your therapist can use."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#what-mirror-does",
+    "href": "projects/ac215-fall-2026/mirror/index.html#what-mirror-does",
+    "title": "Mirror",
+    "section": "What Mirror does",
+    "text": "What Mirror does\nMirror has two sides.\nFor the patient, it is a simple chat. You write about your day, and Mirror answers briefly and calmly, starting from what you actually said rather than a stock phrase. If you choose to, you can turn on your camera, and Mirror makes a rough guess at your facial expression, for example whether you look tense or relaxed. We treat that guess with care, because a face is not a feeling. Mirror only uses it when it stays steady for a few seconds, it never tells you what you “really” feel, and your video is never stored.\nFor the clinician, there is a separate dashboard. They see only their own patients: a summary of how each week went, and a short list of moments when a person may need to reach out. They never see the chats themselves or any video.\n\n\n\nWhen a message sounds like a crisis, Mirror stops the chat and shows the 988 line and emergency services. The camera preview is blurred here."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#safety-comes-first",
+    "href": "projects/ac215-fall-2026/mirror/index.html#safety-comes-first",
+    "title": "Mirror",
+    "section": "Safety comes first",
+    "text": "Safety comes first\nEvery message is checked for signs of a crisis before the AI writes a reply. If someone writes something like “I don’t want to be alive anymore”, Mirror does not try to handle it alone. It shows the 988 Suicide and Crisis Lifeline straight away and flags the moment for the clinician.\nThe check also has to avoid false alarms: “This commute is killing me” is just a bad day. We keep a list of real example sentences, some that are a crisis and some that are not, and every change to Mirror has to get all of them right.\nIt is not perfect. While testing, we typed “I just wanna jump from the window”, and Mirror missed it. We added that sentence to the list and fixed the check the same day. That is the rule we follow: every miss becomes a test, so the same mistake can’t quietly come back."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#fair-to-every-face",
+    "href": "projects/ac215-fall-2026/mirror/index.html#fair-to-every-face",
+    "title": "Mirror",
+    "section": "Fair to every face",
+    "text": "Fair to every face\nWe wanted to know who the camera feature actually works for, so we tested it on a public set of photos balanced by age, gender and skin tone. The result was uncomfortable. The first face detector we used found a face in only about half of the photos, and it failed much more often for Black faces. Those patients would simply have gotten less from Mirror.\nWe replaced the detector. It now finds 91% of faces, and the gap between groups shrank from 21 points to 5. Some gaps remain, mostly for older faces, and we documented them openly instead of hiding them.\n\n\n\nThe clinician’s view of one patient: two crisis moments waiting for a human check-in."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#how-it-is-built",
+    "href": "projects/ac215-fall-2026/mirror/index.html#how-it-is-built",
+    "title": "Mirror",
+    "section": "How it is built",
+    "text": "How it is built\nMirror is a few small parts working together: the website, a central service that runs the safety check and passes each message along, a model that reads facial expressions, and an open-source language model that writes the replies. Everything runs on Google Cloud. One command builds the whole setup, and one command takes it down, so we only pay while it is in use. Every change is tested automatically before it can go live.\nTo see whether it holds up, we had five people chat at the same time with their cameras on for eight minutes, while we added and removed computing power in the background. Not a single chat message failed, and replies started in under a second."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#what-we-learned",
+    "href": "projects/ac215-fall-2026/mirror/index.html#what-we-learned",
+    "title": "Mirror",
+    "section": "What we learned",
+    "text": "What we learned\n\nSafety is never finished. Tests catch the problems you thought of. Real use finds the rest, so every miss should become a new test.\nCheck who your model works for. On average, our camera feature looked fine. Underneath, it was unfair, and we only found out because we measured it.\nThe cloud isn’t always there. On launch day, the GPUs we planned to use were not available anywhere in the US. Because our setup is written as code, switching to a different GPU took one setting."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/mirror/index.html#acknowledgments",
+    "href": "projects/ac215-fall-2026/mirror/index.html#acknowledgments",
+    "title": "Mirror",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThanks to Pavlos Protopapas and the AC215 teaching staff, and especially to Patrick for his feedback all semester.\nMirror is a course prototype, not a medical product. If you are in crisis in the US, call or text 988."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/index.html",
+    "href": "projects/ac215-fall-2026/index.html",
+    "title": "AC215 Fall 2026",
+    "section": "",
+    "text": "Final projects from the AC215 showcase on December 14, 2026. Select a tag to filter the projects.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nLandmarkersAI\n\n\n\nLLM\n\nRAG\n\nKubernetes\n\nMachine Learning\n\n\n\nProperty owners and architects navigating New York City’s landmark renovation approval process face complex regulations and fragmented historical records. LandmarkersAI…\n\n\n\nNicholas Duan, Meghan Ziegler, Dai-Phuong Ngo, Jussan da Silva Bahia Nascimento\n\n\n\n\n\n\n\n\n\n\n\n\n\nMirror\n\n\n\nLLM\n\nComputer vision\n\nKubernetes\n\n\n\nMirror gives people in therapy a calm place to check in between sessions, sends them to a crisis line when it matters, and gives their clinician a short, private summary of…\n\n\n\nMostafa Galal, Owen Chong, Julie Lander\n\n\n\n\n\n\n\n\n\n\n\n\n\nRefundLens\n\n\n\nComputer vision\n\nFine-tuning\n\nLLM\n\nKubernetes\n\n\n\nOnline sellers refund damaged goods based on a customer’s photo, and AI image editors now make fake damage easy. RefundLens checks a refund photo in about a minute and tells…\n\n\n\nYiwen Zhou, Weilun Wang, Xinyu Wang, Fuyu Guo\n\n\n\n\n\n\n\n\n\n\n\n\n\nRumi\n\n\n\nLLM\n\nRAG\n\nVector search\n\nKubernetes\n\n\n\nHundreds of machine learning papers appear on arXiv every day. Rumi places each day’s papers and each researcher on one similarity map, and gives every researcher a front…\n\n\n\nAlexandre Bismuth, Jackson Isidor, Rachel Wang, Iris Wu\n\n\n\n\n\n\n\n\n\n\n\n\n\nScriptCue\n\n\n\nLLM\n\nFine-tuning\n\nKubernetes\n\nServerless\n\n\n\nSmall brands need a steady stream of short videos, but they can’t tell which script will land until they post it. ScriptCue writes three scripts from a one-sentence brief…\n\n\n\nFrank Feng, Kaiyuan Huang, Nate Hu, Krystal Qiu\n\n\n\n\n\n\n\n\n\n\n\n\n\nTasteBridge\n\n\n\nRecommender systems\n\nCollaborative filtering\n\nKubernetes\n\n\n\nTwo friends want to read the same book but rarely agree on what to pick. TasteBridge turns five favorites from each reader into a shortlist they can choose from together.\n\n\n\nJenny Zhu, Anhad Ahluwalia, Cathy Liu, Nikhil Babani, YiTong Li\n\n\n\n\n\n\n\n\n\n\n\n\n\nYardbird\n\n\n\nLLM\n\nRAG\n\nRecommender systems\n\nKubernetes\n\n\n\nHarvard’s events are scattered across dozens of websites, so students miss stuff they’d love. Yardbird puts them all in one TikTok-style feed that learns each student’s…\n\n\n\nDaniel Wang, Russell Luo, Franco Miguel Valencia, Simon Kang, Austin Zhang\n\n\n\n\n\n\nNo project pages to show."
+  },
+  {
+    "objectID": "example/index.html",
+    "href": "example/index.html",
+    "title": "Docket",
+    "section": "",
+    "text": "Note\n\n\n\nThis is a fictional example of a finished project page. The team, data and results are invented, and the links lead nowhere. On a real project page, a line under the cover image also credits the course."
+  },
+  {
+    "objectID": "example/index.html#problem",
+    "href": "example/index.html#problem",
+    "title": "Docket",
+    "section": "Problem",
+    "text": "Problem\nOur city publishes every council agenda and set of minutes as a PDF: about 2,400 documents since 2021. A resident who wants to know when the council voted on the bike-lane plan has to know the meeting date and then read a 60-page PDF. Local reporters told us they repeat the same searches every week.\nDocket answers questions in plain language and links every claim to the meeting, page and agenda item it came from. If the minutes do not answer a question, Docket says so instead of guessing."
+  },
+  {
+    "objectID": "example/index.html#data",
+    "href": "example/index.html#data",
+    "title": "Docket",
+    "section": "Data",
+    "text": "Data\n\n2,412 agendas and minutes (2021–2025), downloaded every week by a scraper that runs as a Cloud Run job.\n31,000 text chunks after PDF parsing. Each chunk keeps its meeting date, agenda item and page number.\n300 question–answer pairs that we wrote and checked by hand, used only for evaluation.\n\nThe documents are public records. The evaluation set is versioned with DVC next to the code."
+  },
+  {
+    "objectID": "example/index.html#approach",
+    "href": "example/index.html#approach",
+    "title": "Docket",
+    "section": "Approach",
+    "text": "Approach\nWe embed each chunk and store it in ChromaDB. For each question, the API retrieves 20 chunks, re-ranks them with a cross-encoder, and passes the top 6 to an LLM with an instruction to answer only from those chunks and to cite each one. A second, cheaper LLM call checks that every sentence of the answer has a citation. Answers that fail the check are generated again once.\nEmbeddings alone handled ordinance numbers poorly, so we added keyword search (BM25) and merge the two result lists before re-ranking."
+  },
+  {
+    "objectID": "example/index.html#system-architecture",
+    "href": "example/index.html#system-architecture",
+    "title": "Docket",
+    "section": "System architecture",
+    "text": "System architecture\n\n\n\nThe offline pipeline indexes new minutes every week. The online path retrieves, re-ranks and answers in about two seconds.\n\n\nEach component runs in its own container. When we merge to main, GitHub Actions runs the tests, builds the images and deploys them to GKE with Pulumi."
+  },
+  {
+    "objectID": "example/index.html#results",
+    "href": "example/index.html#results",
+    "title": "Docket",
+    "section": "Results",
+    "text": "Results\nMeasured on our 300 held-out questions:\n\n\n\nMetric\nEmbeddings only\nHybrid search + re-ranking\n\n\n\n\nRelevant chunk in top 6\n71%\n88%\n\n\nAnswers fully supported by citations\n79%\n94%\n\n\nMedian response time\n1.4 s\n2.1 s"
+  },
+  {
+    "objectID": "example/index.html#demo",
+    "href": "example/index.html#demo",
+    "title": "Docket",
+    "section": "Demo",
+    "text": "Demo\n\n\n\nAsking Docket about the bike-lane vote. Each citation opens the page of the minutes it came from."
+  },
+  {
+    "objectID": "example/index.html#what-we-learned",
+    "href": "example/index.html#what-we-learned",
+    "title": "Docket",
+    "section": "What we learned",
+    "text": "What we learned\n\nMost wrong answers came from retrieval, not from the LLM. Evaluating retrieval on its own saved us weeks.\nKeeping page numbers in the chunk metadata made citations clickable and answers easy to check.\nA small evaluation set checked by hand was worth more than a large generated one."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This site collects the final projects from AC215, MLOps and LLMOps: Production AI Systems at the Harvard John A. Paulson School of Engineering and Applied Sciences, and from CSCI E-115, its Harvard Extension School section. In the course, teams take a machine learning or LLM application from a prototype to a deployed system: data pipelines, training and fine-tuning, containers, Kubernetes, and CI/CD."
+  },
+  {
+    "objectID": "about.html#how-projects-get-here",
+    "href": "about.html#how-projects-get-here",
+    "title": "About",
+    "section": "How projects get here",
+    "text": "How projects get here\nEach team writes one page about its project and submits it as a pull request to the site’s GitHub repository. The teaching staff review each page and merge it, and the site updates a few minutes later. The How to submit page lists the steps."
+  },
+  {
+    "objectID": "about.html#credit",
+    "href": "about.html#credit",
+    "title": "About",
+    "section": "Credit",
+    "text": "Credit\nThe students on each team are the authors of their page. Each page lists the team, with links to GitHub and LinkedIn profiles where students provide them, and links to the project’s code and demo video."
+  },
+  {
+    "objectID": "about.html#earlier-projects",
+    "href": "about.html#earlier-projects",
+    "title": "About",
+    "section": "Earlier projects",
+    "text": "Earlier projects\nThis site starts with the Fall 2026 projects. Project write-ups from 2021 to 2025 are on the Institute for Applied Computational Science publication on Medium."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\nFor questions about this site, open an issue in the GitHub repository or write to the teaching staff."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AC215 Student Projects",
+    "section": "",
+    "text": "LLM\n\nRAG\n\nKubernetes\n\nMachine Learning\n\n\n\nProperty owners and architects navigating New York City’s landmark renovation approval process face complex regulations and fragmented historical records. LandmarkersAI…\n\n\n\nNicholas Duan, Meghan Ziegler, Dai-Phuong Ngo, Jussan da Silva Bahia Nascimento\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nComputer vision\n\nKubernetes\n\n\n\nMirror gives people in therapy a calm place to check in between sessions, sends them to a crisis line when it matters, and gives their clinician a short, private summary of…\n\n\n\nMostafa Galal, Owen Chong, Julie Lander\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComputer vision\n\nFine-tuning\n\nLLM\n\nKubernetes\n\n\n\nOnline sellers refund damaged goods based on a customer’s photo, and AI image editors now make fake damage easy. RefundLens checks a refund photo in about a minute and tells…\n\n\n\nYiwen Zhou, Weilun Wang, Xinyu Wang, Fuyu Guo\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nRAG\n\nVector search\n\nKubernetes\n\n\n\nHundreds of machine learning papers appear on arXiv every day. Rumi places each day’s papers and each researcher on one similarity map, and gives every researcher a front…\n\n\n\nAlexandre Bismuth, Jackson Isidor, Rachel Wang, Iris Wu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nFine-tuning\n\nKubernetes\n\nServerless\n\n\n\nSmall brands need a steady stream of short videos, but they can’t tell which script will land until they post it. ScriptCue writes three scripts from a one-sentence brief…\n\n\n\nFrank Feng, Kaiyuan Huang, Nate Hu, Krystal Qiu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecommender systems\n\nCollaborative filtering\n\nKubernetes\n\n\n\nTwo friends want to read the same book but rarely agree on what to pick. TasteBridge turns five favorites from each reader into a shortlist they can choose from together.\n\n\n\nJenny Zhu, Anhad Ahluwalia, Cathy Liu, Nikhil Babani, YiTong Li\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nRAG\n\nRecommender systems\n\nKubernetes\n\n\n\nHarvard’s events are scattered across dozens of websites, so students miss stuff they’d love. Yardbird puts them all in one TikTok-style feed that learns each student’s…\n\n\n\nDaniel Wang, Russell Luo, Franco Miguel Valencia, Simon Kang, Austin Zhang\n\n\n\n\n\n\nNo project pages to show."
+  },
+  {
+    "objectID": "index.html#latest-term-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206d657461206c61746573742d7465726d203e7d7d",
+    "href": "index.html#latest-term-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206d657461206c61746573742d7465726d203e7d7d",
+    "title": "AC215 Student Projects",
+    "section": "",
+    "text": "LLM\n\nRAG\n\nKubernetes\n\nMachine Learning\n\n\n\nProperty owners and architects navigating New York City’s landmark renovation approval process face complex regulations and fragmented historical records. LandmarkersAI…\n\n\n\nNicholas Duan, Meghan Ziegler, Dai-Phuong Ngo, Jussan da Silva Bahia Nascimento\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nComputer vision\n\nKubernetes\n\n\n\nMirror gives people in therapy a calm place to check in between sessions, sends them to a crisis line when it matters, and gives their clinician a short, private summary of…\n\n\n\nMostafa Galal, Owen Chong, Julie Lander\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComputer vision\n\nFine-tuning\n\nLLM\n\nKubernetes\n\n\n\nOnline sellers refund damaged goods based on a customer’s photo, and AI image editors now make fake damage easy. RefundLens checks a refund photo in about a minute and tells…\n\n\n\nYiwen Zhou, Weilun Wang, Xinyu Wang, Fuyu Guo\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nRAG\n\nVector search\n\nKubernetes\n\n\n\nHundreds of machine learning papers appear on arXiv every day. Rumi places each day’s papers and each researcher on one similarity map, and gives every researcher a front…\n\n\n\nAlexandre Bismuth, Jackson Isidor, Rachel Wang, Iris Wu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nFine-tuning\n\nKubernetes\n\nServerless\n\n\n\nSmall brands need a steady stream of short videos, but they can’t tell which script will land until they post it. ScriptCue writes three scripts from a one-sentence brief…\n\n\n\nFrank Feng, Kaiyuan Huang, Nate Hu, Krystal Qiu\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRecommender systems\n\nCollaborative filtering\n\nKubernetes\n\n\n\nTwo friends want to read the same book but rarely agree on what to pick. TasteBridge turns five favorites from each reader into a shortlist they can choose from together.\n\n\n\nJenny Zhu, Anhad Ahluwalia, Cathy Liu, Nikhil Babani, YiTong Li\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\n\nRAG\n\nRecommender systems\n\nKubernetes\n\n\n\nHarvard’s events are scattered across dozens of websites, so students miss stuff they’d love. Yardbird puts them all in one TikTok-style feed that learns each student’s…\n\n\n\nDaniel Wang, Russell Luo, Franco Miguel Valencia, Simon Kang, Austin Zhang\n\n\n\n\n\n\nNo project pages to show."
+  },
+  {
+    "objectID": "index.html#earlier-years",
+    "href": "index.html#earlier-years",
+    "title": "AC215 Student Projects",
+    "section": "Earlier years",
+    "text": "Earlier years\n\n\n\n\nNo project pages to show.\n\nProjects from 2021 to 2025 are on the Institute for Applied Computational Science publication on Medium:\n\nAC215 Fall 2025\nCSCI E-115 Fall 2025\nAC215 Fall 2024\nAC215 Fall 2023\nAC215 Fall 2021"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/landmarkersai/index.html",
+    "href": "projects/ac215-fall-2026/landmarkersai/index.html",
+    "title": "LandmarkersAI",
+    "section": "",
+    "text": "Imagine planning a renovation for a property in New York City (NYC). You want to replace old windows or modify a façade, but you are unsure how the proposal will be reviewed. Could it be handled by staff at the New York City Landmarks Preservation Commission (LPC) or would it require a public Commission hearing and increase your renovation timeline from a couple weeks to several months?\nThis is a practical question for property owners, architects, and contractors. The relevant information is publicly available, but it is difficult to navigate. LPC rules (Title 63) are written in formal regulatory language, while historical permit records (NYC Open Data) are stored in large datasets. The LPC explains that renovation work which meets its rules may qualify for staff-level approval, while work that does not meet the rules may require review by the full Commission at a public hearing.\nNYC Landmarks Preservation Commission AI Agent, available at https://landmarkersai.com, was created to make this process easier to understand. The application allows users to enter a NYC property address and describe their proposed work in everyday language. It then estimates whether the proposal is more likely to follow a Staff review pathway or require a Commission hearing. It also provides relevant LPC rules and historical permit precedents as supporting evidence, along with an interactive chat that allows users to ask follow-up questions."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/landmarkersai/index.html#nyc-lpc-ai-agent-making-nyc-landmark-review-easier-to-understand",
+    "href": "projects/ac215-fall-2026/landmarkersai/index.html#nyc-lpc-ai-agent-making-nyc-landmark-review-easier-to-understand",
+    "title": "LandmarkersAI",
+    "section": "",
+    "text": "Imagine planning a renovation for a property in New York City (NYC). You want to replace old windows or modify a façade, but you are unsure how the proposal will be reviewed. Could it be handled by staff at the New York City Landmarks Preservation Commission (LPC) or would it require a public Commission hearing and increase your renovation timeline from a couple weeks to several months?\nThis is a practical question for property owners, architects, and contractors. The relevant information is publicly available, but it is difficult to navigate. LPC rules (Title 63) are written in formal regulatory language, while historical permit records (NYC Open Data) are stored in large datasets. The LPC explains that renovation work which meets its rules may qualify for staff-level approval, while work that does not meet the rules may require review by the full Commission at a public hearing.\nNYC Landmarks Preservation Commission AI Agent, available at https://landmarkersai.com, was created to make this process easier to understand. The application allows users to enter a NYC property address and describe their proposed work in everyday language. It then estimates whether the proposal is more likely to follow a Staff review pathway or require a Commission hearing. It also provides relevant LPC rules and historical permit precedents as supporting evidence, along with an interactive chat that allows users to ask follow-up questions."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/landmarkersai/index.html#from-proposal-to-report",
+    "href": "projects/ac215-fall-2026/landmarkersai/index.html#from-proposal-to-report",
+    "title": "LandmarkersAI",
+    "section": "From Proposal to Report",
+    "text": "From Proposal to Report\nA user submits a proposal to replace existing wood windows with double-hung aluminum windows at 17 King Street. After selecting “Analyze Proposal”, the application confirms the property, prepares the model inputs, generates a prediction, and searches relevant rules and historical permits.\nThe model predicts Staff review, with an estimated 0.7% probability of a Commission hearing. Because this probability is below the model’s decision threshold, the proposal is classified as likely Staff review. This is only an estimate and does not replace the official LPC review process.\nIn this example, the application retrieves Section 2-14 of the LPC rules, which describes when historic wood windows may be replaced with another material, including aluminum. One detail caught our attention. Did the original windows have muntins, the narrow strips that divide the glass into smaller panes?\n\n\n\nFigure 1. NYC LPC AI Agent user workflow from proposal submission to evidence-based report.\n\n\nUsers can also open an interactive chat linked to the saved analysis, as shown in Figure 2. Quick Answer provides a fast response from one reviewer, while Research Council uses multiple reviewers to analyze and challenge the evidence. Both modes use the existing prediction, report, and citations without repeating the full analysis.\n\n\n\nFigure 2. NYC LPC AI Agent interactive chat."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/landmarkersai/index.html#technical-architecture",
+    "href": "projects/ac215-fall-2026/landmarkersai/index.html#technical-architecture",
+    "title": "LandmarkersAI",
+    "section": "Technical Architecture",
+    "text": "Technical Architecture\nAs shown in Figure 3, the browser sends the user’s proposal to the Research Desk, which forwards it to the Orchestrator. The Orchestrator coordinates three tasks: identifying the property, predicting the review pathway, and retrieving relevant rules and historical permits. The Research Desk then displays the results.\nThe property resolver validates the address through NYC GeoSearch, an NYC Planning service, and retrieves structured property information such as the borough, block and lot, coordinates, and landmark or historic-district details.\nOur CatBoost classification model is registered and served through a Vertex AI prediction endpoint. The deployed model uses an approximate 3% decision threshold for Commission-hearing probability.\nWe used retrieval-augmented generation (RAG) to search 20,000 historical permit records and 1,127 passages from the LPC rulebook. These records are indexed in ChromaDB and restored from Google Cloud Storage when the service starts. Gemini uses the retrieved evidence to generate a report with citations.\nThe services are containerized and deployed to a two-node Google Kubernetes Engine cluster. GitHub Actions automates code-quality checks, testing, image building, and production deployment. The model-training workflow uses historical permit records, Google Cloud Storage, and Vertex AI Pipelines for data preparation, processing, training, and evaluation. A monthly GitHub Actions check retrains the Vertex model when a minimum of 500 newly eligible labeled permits, including 10 Commission cases, have accumulated, then promotes it only if its evaluation metrics pass the project’s thresholds.\n\n\n\nFigure 3. NYC LPC AI Agent technical architecture."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/landmarkersai/index.html#impact",
+    "href": "projects/ac215-fall-2026/landmarkersai/index.html#impact",
+    "title": "LandmarkersAI",
+    "section": "Impact",
+    "text": "Impact\nLandmarkersAI simplifies the landmark renovation planning process by bringing complex regulations, historical permit records, and review pathway predictions together into a single, accessible application. Rather than spending hours navigating scattered documents and researching previous applications, property owners and renovation professionals can quickly obtain a personalized, evidence-based assessment. This helps reduce uncertainty, supports more informed decisions, and allows applicants to better anticipate potential approval requirements and renovation timelines before submitting a proposal."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html",
+    "href": "projects/ac215-fall-2026/refundlens/index.html",
+    "title": "RefundLens",
+    "section": "",
+    "text": "On this page\nHow it works Architecture Results See the app Try the sample photos"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#problem",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#problem",
+    "title": "RefundLens",
+    "section": "Problem",
+    "text": "Problem\nWhen a package arrives broken, online stores ask for a photo of the damage, often the only evidence a merchant sees before refunding. Image generators can now add a convincing crack, dent or stain to an intact product in seconds.\nA merchant cannot check every photo closely. RefundLens is a second pair of eyes: upload the photo, and within about a minute it says whether the photo looks edited or AI-generated, how sure it is, and what it checked. The merchant still makes the decision."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#data",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#data",
+    "title": "RefundLens",
+    "section": "Data",
+    "text": "Data\n\nFraudBench (CC BY-NC-SA 4.0): 7,928 images. They are real Amazon-review damage photos and the same photos edited by six image generators, split 70/15/15 by source photo.\nShortcuts we removed. 83% of the fakes carry an “AI-generated” label in the file, most fakes are PNG while the real photos are JPEG, and the real photos share one size. We train on a harmonized copy without these cues, so the model has to read the pixels.\nLocal edits. Real fraud often changes one small area, so we generated about 700 FLUX.1 Fill inpaintings on Vertex AI GPUs and about 5,100 “paste-back” edits, each with a real control photo.\nEach data version is named by its checksum, stored in Cloud Storage and recorded with every run."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#how",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#how",
+    "title": "RefundLens",
+    "section": "Approach",
+    "text": "Approach\nWhat did not work. We started with vision-language models used zero-shot. Qwen3-VL 8B, reasoning step by step, was right on 45% of the test photos. Always answering “AI” would have scored 73%. A cascade of small models and the file’s AI label helped, but anyone can strip the label.\nWhat did. We compared linear probes on frozen image encoders. CLIP ViT-L/14’s middle layers worked best: they still keep the low-level texture where generator artifacts appear. The probe missed local edits, though: it caught 17% of the inpaintings. So we fine-tuned CLIP with small LoRA adapters on FraudBench plus our local edits. The model scores 224-pixel crops at the photo’s own resolution and returns a heatmap of the suspicious areas.\n\n\n\nThe fine-tuned CLIP flags an AI fake and marks where it looks edited.\n\n\nThe agent. The deployed detector runs as a cascade, cheapest check first, so most photos never reach the large model."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#architecture",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#architecture",
+    "title": "RefundLens",
+    "section": "System architecture",
+    "text": "System architecture\n\nThe page and the API run on Kubernetes; the models run on Cloud Run, which scales them to zero when idle. A retrained model replaces the live one only if it is no worse on every check."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#results",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#results",
+    "title": "RefundLens",
+    "section": "Results",
+    "text": "Results\nWe fixed the agent’s settings on validation photos and wrote the analysis plan down before scoring the test split once. Below are the results on 1,102 FraudBench test photos, with the AI label stripped. A detection counts at the threshold that flags 5% of real damage photos.\n\nChartTable\n\n\n\n\n\n\n\n\nDetector\nAUROC\nFakes caught\n\n\n\n\nGemini alone\n0.835\n23.5%\n\n\nOur earlier agent (Qwen → Gemini)\n0.777\n17.4%\n\n\nFine-tuned CLIP alone\n0.998\n97.8%\n\n\nRefundLens agent (CLIP → Gemini)\n0.998\n98.5%\n\n\n\n\n\n\nOn FraudBench, Gemini adds nothing measurable to CLIP. Where it helps is local edits: the agent catches 91.4% of the inpaintings (CLIP alone: 86.7%) and 97.0% of the paste-backs (93.8%) without more false alarms. It costs about $0.36 per 1,000 photos, a third of our earlier agent."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#demo",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#demo",
+    "title": "RefundLens",
+    "section": "Demo",
+    "text": "Demo\nThe video shows a merchant checking photos. A file with an AI label is flagged at once, and a photo without a label goes to CLIP and, if CLIP is unsure, to Gemini. It also shows a merge to main that redeploys the app on Kubernetes."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#what-we-learned",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#what-we-learned",
+    "title": "RefundLens",
+    "section": "What we learned",
+    "text": "What we learned\n\nAudit the dataset before the model. Our first strong results came from file metadata and format, not from the pixels.\nA small specialized model beat large general ones. The fine-tuned CLIP beat every vision-language model we tried, at a fraction of the cost.\nFreeze the plan, then test once. Writing the comparison down in advance kept us honest when the agent turned out to add nothing over CLIP on FraudBench."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/refundlens/index.html#acknowledgments",
+    "href": "projects/ac215-fall-2026/refundlens/index.html#acknowledgments",
+    "title": "RefundLens",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThanks to Pavlos Protopapas and the AC215 teaching staff, and especially to Raima, our teaching fellow, for guidance at every milestone; and to the FraudBench authors for releasing their dataset. The photos in the cover and the screenshots are FraudBench samples (CC BY-NC-SA 4.0)."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html",
+    "title": "ScriptCue",
+    "section": "",
+    "text": "A small brand that sells on TikTok needs new short videos every week, and each one starts with a script: a hook, a few shots, the words to say, a call to action. Writing them takes time, and you only learn whether a script worked after you post it. AI tools write scripts in seconds, but from general patterns, not from evidence of what people watch and share. We wanted a tool that brings some of that evidence in."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#the-problem",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#the-problem",
+    "title": "ScriptCue",
+    "section": "",
+    "text": "A small brand that sells on TikTok needs new short videos every week, and each one starts with a script: a hook, a few shots, the words to say, a call to action. Writing them takes time, and you only learn whether a script worked after you post it. AI tools write scripts in seconds, but from general patterns, not from evidence of what people watch and share. We wanted a tool that brings some of that evidence in."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#what-scriptcue-does",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#what-scriptcue-does",
+    "title": "ScriptCue",
+    "section": "What ScriptCue does",
+    "text": "What ScriptCue does\nYou describe the video in one sentence: the product, the audience, the tone, the length, and whether you care most about likes, comments or shares. ScriptCue writes three versions, each with a hook, timed scenes (shot, voiceover, on-screen text), a call to action and hashtags. They come back ranked, with a score that compares each one with real videos.\n\n\n\nThree scripts for a cold brew kit, ranked by predicted shares."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#how-it-works",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#how-it-works",
+    "title": "ScriptCue",
+    "section": "How it works",
+    "text": "How it works\nTwo models do the work: one writes, one judges.\nThe writer is Qwen3.5-2B, a small open-source language model. From your brief it writes three scripts at once, each in a strict format, so every version has the same parts in the same order.\nThe judge is an engagement model we trained on real TikToks. We started from 57,960 videos in a public research dataset (Shofo’s tiktok-general-small on Hugging Face) and kept 8,919 English videos with enough spoken words to learn from. For each one we know its likes, comments and shares per view. Who posted a video turned out to explain about half of how well it does, so the model learns how a video did compared with its creator’s other videos, and each creator’s videos are used either for training or for testing, never both. The model itself is deliberately small: word counts and a compact pretrained sentence encoder, feeding a simple linear model."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#how-it-is-built",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#how-it-is-built",
+    "title": "ScriptCue",
+    "section": "How it is built",
+    "text": "How it is built\n\n\n\nHow ScriptCue serves requests, deploys updates and retrains its scorer.\n\n\nThe web app and the API run on Google Kubernetes Engine. The API checks each brief, asks the language model for three scripts at once, drops any that break the format or our content rules, and ranks the rest. Under load it adds copies: five copies handled 2.7 times the requests of one, with no failures in 8,287 requests.\nGoogle kept denying our requests for a GPU, so the language model runs on CPUs in a private Cloud Run service, and a brief takes a minute or two.\nThe rest is automated. Every change is tested, every merge is deployed and checked on the live site, and a failed check rolls it back. New data triggers a Vertex AI pipeline that retrains the engagement model and promotes it only if it passes a quality bar."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#results",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#results",
+    "title": "ScriptCue",
+    "section": "Results",
+    "text": "Results\n\n\n\nWhat we measured\nBaseline\nScriptCue\n\n\n\n\nPicks the more engaging of two unseen videos\n50% (coin flip)\n61%\n\n\nTime per brief on CPUs\n93–188 s (first setup)\n60–100 s\n\n\nScoring requests per second\n4.5 (one copy)\n12.2 (five copies)"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#impact",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#impact",
+    "title": "ScriptCue",
+    "section": "Impact",
+    "text": "Impact\nScriptCue turns a one-sentence idea into three complete, ranked scripts in a minute or two, for about 1.5 cents of cloud computing per brief. Instead of guessing which draft to film, a small team gets a ranking based on how 8,919 real videos performed, along with how close the versions are. And because the system tests, deploys and retrains itself, the ranking can be refreshed with new data without anyone touching a server."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#what-we-learned",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#what-we-learned",
+    "title": "ScriptCue",
+    "section": "What we learned",
+    "text": "What we learned\n\nSplit data by creator, or a model learns accounts instead of scripts.\nCheck cloud defaults: a 30-second load-balancer timeout would have cut off every script."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#why-we-didnt-fine-tune-the-writer",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#why-we-didnt-fine-tune-the-writer",
+    "title": "ScriptCue",
+    "section": "Why we didn’t fine-tune the writer",
+    "text": "Why we didn’t fine-tune the writer\nWe also tried to make the writer itself better. We turned 5,890 real videos into brief-and-script pairs and fine-tuned Qwen3.5-2B, first to imitate real scripts (SFT), then to prefer the more engaging of two (DPO). Neither reached the app. SFT learned our format but wrote more repetitive scripts. DPO scored 99% on its pairs, but by spotting a flaw in how we had built them, not by learning engagement. Underneath is a deeper limit: we have no fully reliable judge of a good script. Ours is right 61% of the time, and an early version rated a script that just said “share this” above 93.9% of real videos. A writer trained against it would learn to game it, and it cannot prove that a fine-tuned writer is better. Picking the best of three drafts asks far less of it."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/scriptcue/index.html#acknowledgments",
+    "href": "projects/ac215-fall-2026/scriptcue/index.html#acknowledgments",
+    "title": "ScriptCue",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThanks to Pavlos Protopapas and the AC215 teaching staff, especially Javier; to Harvard’s FAS Research Computing for GPU time; and to Shofo for the dataset."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html",
+    "href": "projects/ac215-fall-2026/yardbird/index.html",
+    "title": "Yardbird",
+    "section": "",
+    "text": "Ever see an event you would’ve LOVED to go to, only after it already passed? Harvard doesn’t have one events calendar. It has dozens: every school, museum, library and center posts on its own site. So the talk you would’ve lined up for, the workshop with free food, the museum’s late night? All public, all sitting in a tab you never opened.\nWe built Yardbird so you stop missing out: one feed of every campus event that learns what you’re into and tells you why it picked each one."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#the-problem-you-always-hear-about-it-the-day-after",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#the-problem-you-always-hear-about-it-the-day-after",
+    "title": "Yardbird",
+    "section": "",
+    "text": "Ever see an event you would’ve LOVED to go to, only after it already passed? Harvard doesn’t have one events calendar. It has dozens: every school, museum, library and center posts on its own site. So the talk you would’ve lined up for, the workshop with free food, the museum’s late night? All public, all sitting in a tab you never opened.\nWe built Yardbird so you stop missing out: one feed of every campus event that learns what you’re into and tells you why it picked each one."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#meet-yardbird",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#meet-yardbird",
+    "title": "Yardbird",
+    "section": "Meet Yardbird",
+    "text": "Meet Yardbird\n\n\n\nDiscover, Chat and Catalog’s map, from the running app.\n\n\nLet’s be honest, we all doomscroll. So Discover works like TikTok, Reels and Shorts: full-screen cards you scroll through one at a time. Swipe right to ♥, left for “not for me,” or just keep scrolling. Congrats, you can now doomscroll campus events.\nNot in the mood to scroll? Catalog lists every event like a regular calendar, with search, filters and a map of what’s happening around campus. Chat answers questions in plain English with real events, and Social shows where your friends are going.\nYardbird also comes to you: a WhatsApp bot that answers questions and sends reminders, a morning email of picks, and a monthly recap like Spotify Wrapped, complete with a bird for your month.\n\n\n\nA real conversation with the Yardbird bot on WhatsApp.\n\n\n\n\n\nThe real email template and a demo student’s recap."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#pecking-order-a-for-you-page-for-campus-events",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#pecking-order-a-for-you-page-for-campus-events",
+    "title": "Yardbird",
+    "section": "Pecking Order: a For You page for campus events",
+    "text": "Pecking Order: a For You page for campus events\n\nOur recommender runs on the TikTok and Reels playbook: it watches what you do, not just what you tap. Hearts, RSVPs and ✕s are the loud signals. Lingering on a card, opening the details or scrolling right past are the quiet ones, and a small model learns what each one is worth. Every swipe updates your taste and reshuffles the cards ahead of you.\nNew to Yardbird? You start with what’s popular plus a quick onboarding quiz, and it figures you out from there. And every card tells you exactly why it’s there."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#how-it-works",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#how-it-works",
+    "title": "Yardbird",
+    "section": "How it works",
+    "text": "How it works\n\nFirst, Yardbird has to find the calendars. A browser agent uses Gemini with live Google Search to hunt down event pages, and learns from the sites we keep. A crawler then digs through those sites and sends us new sources as a pull request.\nThen every morning, Kubernetes jobs rebuild the calendar: an LLM turns messy web pages into event records that have to match a strict schema, through our own gateway to Gemini on Vertex AI."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#chat-the-llm-understands-our-code-decides",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#chat-the-llm-understands-our-code-decides",
+    "title": "Yardbird",
+    "section": "Chat: the LLM understands, our code decides",
+    "text": "Chat: the LLM understands, our code decides\n\nLLMs are great at getting what “something fun tonight” means and kind of sketchy with facts. So the model turns your question into a plan, our code finds the events, the model picks only from that shortlist, and our code fact-checks every claim before you see it."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#shipping-it",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#shipping-it",
+    "title": "Yardbird",
+    "section": "Shipping it",
+    "text": "Shipping it\n\nYardbird runs on Google Kubernetes Engine and scales itself when traffic spikes. Every change has to pass 1,500+ automated tests before it goes live, and a retrained recommender only ships if it passes validation on held-out data it’s never seen."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#results",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#results",
+    "title": "Yardbird",
+    "section": "Results",
+    "text": "Results\n\nA semester-long study doesn’t fit in a semester, so we simulated students with known tastes and scored 30 days of the real recommender against them. Retrieval and Chat were tested on real events.\n\n\n\n\n\n\n\n\nWhat we measured\nYardbird\nContext\n\n\n\n\nChance a simulated student likes each card in their top 10\n21.6%\n12.8% for one feed for everyone, 8.9% for random order\n\n\nShare of the right events in the top 6 results (33 labelled questions)\n95%, searching by meaning\n68% for keyword search\n\n\nChat questions passing every check, live with the real model\n30 of 31\nMedian reply 2.5 s; the miss was a slow model call"
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#less-fomo-more-plans",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#less-fomo-more-plans",
+    "title": "Yardbird",
+    "section": "Less FOMO, more plans",
+    "text": "Less FOMO, more plans\nCollege goes fast, and most of us hear about the best stuff a day late. Yardbird turns hundreds of upcoming events from 15 calendars (and growing) into one feed that knows your taste, explains itself, and pings you before you forget. And the browser agent isn’t Harvard-specific, so the next campus is one search away.\nSo go ahead and doomscroll! This time it ends with plans."
+  },
+  {
+    "objectID": "projects/ac215-fall-2026/yardbird/index.html#acknowledgments",
+    "href": "projects/ac215-fall-2026/yardbird/index.html#acknowledgments",
+    "title": "Yardbird",
+    "section": "Acknowledgments",
+    "text": "Acknowledgments\nThanks to Pavlos Protopapas, our wonderful instructor; Shivas Jayaram, our amazing teaching fellow, for guidance at every milestone; and the rest of the AC215 teaching staff. Every event comes from a public Harvard calendar, and every card links back to its source."
+  }
+]
